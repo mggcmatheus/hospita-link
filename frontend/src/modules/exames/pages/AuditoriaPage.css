@@ -1,0 +1,157 @@
+@import './PrescricoesPage.css';
+
+.reconciliar-form {
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+}
+
+.reconciliar-form .form-group {
+  flex: 1;
+}
+
+.auditorias-list {
+  margin-top: 30px;
+}
+
+.auditorias-list h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.auditoria-card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.auditoria-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.auditoria-header h3 {
+  margin: 0 0 5px 0;
+  color: #2c3e50;
+}
+
+.auditoria-meta {
+  color: #7f8c8d;
+  font-size: 14px;
+  margin: 0;
+}
+
+.auditoria-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #7f8c8d;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.stat-value-error {
+  color: #e74c3c;
+}
+
+.discrepancias-section {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #ecf0f1;
+}
+
+.discrepancias-section h4 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.discrepancias-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.discrepancia-item {
+  padding: 15px;
+  border-radius: 5px;
+  border-left: 4px solid;
+}
+
+.discrepancia-baixa {
+  background-color: #fff3cd;
+  border-left-color: #ffc107;
+}
+
+.discrepancia-media {
+  background-color: #ffeaa7;
+  border-left-color: #f39c12;
+}
+
+.discrepancia-alta {
+  background-color: #ffebee;
+  border-left-color: #e74c3c;
+}
+
+.discrepancia-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.discrepancia-detalhes {
+  margin: 10px 0;
+  color: #2c3e50;
+}
+
+.discrepancia-valor {
+  margin: 5px 0 0 0;
+  font-weight: 600;
+  color: #e74c3c;
+}
+
+.badge-tipo {
+  background-color: #34495e;
+  color: white;
+}
+
+.badge-processando {
+  background-color: #f39c12;
+  color: white;
+}
+
+.badge-concluida {
+  background-color: #27ae60;
+  color: white;
+}
+
+.badge-erro {
+  background-color: #e74c3c;
+  color: white;
+}
+

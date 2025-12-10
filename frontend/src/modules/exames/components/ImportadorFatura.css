@@ -1,0 +1,103 @@
+.importador-fatura {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.importador-fatura h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.drop-zone {
+  border: 2px dashed #bdc3c7;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  background-color: #f8f9fa;
+  margin-top: 20px;
+}
+
+.drop-zone:hover {
+  border-color: #3498db;
+  background-color: #e8f4f8;
+}
+
+.drop-zone.arrastando {
+  border-color: #3498db;
+  background-color: #d4edff;
+  transform: scale(1.02);
+}
+
+.drop-zone.importando {
+  border-color: #27ae60;
+  background-color: #d4f4dd;
+  cursor: wait;
+}
+
+.drop-zone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.drop-zone-content svg {
+  color: #7f8c8d;
+}
+
+.drop-zone.arrastando svg,
+.drop-zone:hover svg {
+  color: #3498db;
+}
+
+.drop-zone-content p {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.drop-zone-content p strong {
+  color: #3498db;
+}
+
+.drop-zone-hint {
+  font-size: 14px;
+  color: #7f8c8d;
+}
+
+.drop-zone-formats {
+  font-size: 12px;
+  color: #95a5a6;
+  margin-top: 5px;
+}
+
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.success-message {
+  background-color: #27ae60;
+  color: white;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 15px;
+  text-align: center;
+}
